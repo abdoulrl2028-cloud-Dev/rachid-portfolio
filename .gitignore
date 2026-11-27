@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+**/.venv
+**/__pycache__/
+**/.pytest_cache/
+services/api/data/
+services/api/uploads/
+*.db
+web/.next/
+web/node_modules/
+web/out/

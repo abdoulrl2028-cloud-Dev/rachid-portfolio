@@ -1,0 +1,1640 @@
+[
+  {
+    "slug": "enterpriseflow",
+    "title": "EnterpriseFlow",
+    "category": "fullstack",
+    "tags": [
+      "fullstack",
+      "frontend",
+      "backend"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/enterpriseflow",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Business management app with dashboard, clients, staff, projects, tasks, finance, reports, and role-based access. Seed data is marked as demonstration. No live demo URL is published.",
+      "pt": "Gestão empresarial com painel, clientes, equipe, projetos, tarefas, financeiro, relatórios e acesso por perfil. O seed marca os dados como demonstração. Nenhuma URL de demonstração ao vivo foi publicada.",
+      "fr": "Gestion d'entreprise avec tableau de bord, clients, équipe, projets, tâches, finances, rapports et accès par rôle. Les données de seed sont marquées comme démonstration. Aucune URL de démo en ligne n'est publiée."
+    },
+    "architecture": null,
+    "features": {
+      "en": "Cookie session, CRUD modules, financial totals, CSV export, and API tests. The running copy in this workspace is local only.",
+      "pt": "Sessão por cookie, módulos de CRUD, totais financeiros, exportação CSV e testes de API. A cópia em execução neste ambiente é apenas local.",
+      "fr": "Session par cookie, modules CRUD, totaux financiers, export CSV et tests d'API. La copie en cours d'exécution ici est uniquement locale."
+    },
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "devjobs",
+    "title": "DevJobs",
+    "category": "fullstack",
+    "tags": [
+      "fullstack",
+      "frontend",
+      "backend"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "REST"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/devjobs",
+    "demo": "https://devjobs-peach-six.vercel.app",
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Tech job board built with Next.js, TypeScript, and a REST API. A live deployment is published.",
+      "pt": "Quadro de vagas de tecnologia feito com Next.js, TypeScript e uma API REST. Há uma publicação ao vivo.",
+      "fr": "Tableau d'offres tech réalisé avec Next.js, TypeScript et une API REST. Un déploiement public est en ligne."
+    },
+    "architecture": null,
+    "features": {
+      "en": "The public description covers a job board, a Next.js interface, and a REST API. Database, authentication, and tests are not documented in the repository description.",
+      "pt": "A descrição pública cobre um quadro de vagas, uma interface Next.js e uma API REST. Banco de dados, autenticação e testes não estão documentados na descrição do repositório.",
+      "fr": "La description publique couvre un tableau d'offres, une interface Next.js et une API REST. Base de données, authentification et tests ne sont pas documentés dans la description du dépôt."
+    },
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "nexa",
+    "title": "Nexa",
+    "category": "fullstack",
+    "tags": [
+      "fullstack",
+      "backend",
+      "mobile"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "Web",
+      "Android",
+      "Desktop"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/nexa",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Cross-platform social network with FastAPI, web, Android, and desktop. No live demo URL is published.",
+      "pt": "Rede social multiplataforma com FastAPI, web, Android e desktop. Nenhuma URL de demonstração ao vivo foi publicada.",
+      "fr": "Réseau social multiplateforme avec FastAPI, web, Android et desktop. Aucune URL de démo en ligne n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "gamestore-studio",
+    "title": "GameStore Studio",
+    "category": "fullstack",
+    "tags": [
+      "fullstack",
+      "backend",
+      "frontend"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "TypeScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/gamestore-studio",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Store for developers to publish games, with administrator review, purchase, and protected download. No live demo URL is published.",
+      "pt": "Loja para desenvolvedores publicarem jogos, com análise do administrador, compra e download protegido. Nenhuma URL de demonstração ao vivo foi publicada.",
+      "fr": "Boutique permettant aux développeurs de publier des jeux, avec revue par l'administrateur, achat et téléchargement protégé. Aucune URL de démo n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "ia-entrevistador",
+    "title": "IA Entrevistador",
+    "category": "ai",
+    "tags": [
+      "ai",
+      "fullstack"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "JavaScript",
+      "Full stack"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/ia-entrevistador",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Full-stack AI interview simulator. Model, evaluation results, and a live demo are not documented in the public description.",
+      "pt": "Simulador de entrevistas com IA, em full stack. Modelo, resultados de avaliação e demonstração ao vivo não estão documentados na descrição pública.",
+      "fr": "Simulateur d'entretien avec IA, en full stack. Le modèle, les résultats d'évaluation et la démo en ligne ne sont pas documentés dans la description publique."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "appointment-system-api",
+    "title": "Appointment System API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "Swagger"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/appointment-system-api",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Java scheduling API with users, services, validation, and Swagger.",
+      "pt": "API de agendamento em Java, com usuários, serviços, validação e Swagger.",
+      "fr": "API de prise de rendez-vous en Java, avec utilisateurs, services, validation et Swagger."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "api-usuarios-produtos",
+    "title": "Users and Products API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "JWT"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/api-usuarios-produtos",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Users and products REST API with Node.js, Express, PostgreSQL, and JWT.",
+      "pt": "API REST de usuários e produtos com Node.js, Express, PostgreSQL e JWT.",
+      "fr": "API REST d'utilisateurs et de produits avec Node.js, Express, PostgreSQL et JWT."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "api-usuarios-produtos-prisma",
+    "title": "Users and Products API with Prisma",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma",
+      "JWT"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/api-usuarios-produtos.2",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "REST API with Node.js, Express, PostgreSQL, and Prisma. The repository describes full CRUD and JWT authentication.",
+      "pt": "API REST com Node.js, Express, PostgreSQL e Prisma. O repositório descreve CRUD completo e autenticação JWT.",
+      "fr": "API REST avec Node.js, Express, PostgreSQL et Prisma. Le dépôt décrit un CRUD complet et une authentification JWT."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "registration-api",
+    "title": "Registration API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "JWT"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/API-REST-para-Sistema-de-Cadastro-Node.js-",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Registration REST API with Node.js, Express, PostgreSQL, and JWT.",
+      "pt": "API REST de cadastro com Node.js, Express, PostgreSQL e JWT.",
+      "fr": "API REST d'inscription avec Node.js, Express, PostgreSQL et JWT."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "user-management-api",
+    "title": "User Management API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Python",
+      "JWT",
+      "REST"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/User-Management-API",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "User registration API with JWT login and role permissions.",
+      "pt": "API de cadastro de usuários com login JWT e permissões por papel.",
+      "fr": "API d'inscription d'utilisateurs avec connexion JWT et permissions par rôle."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "ticket-api",
+    "title": "Ticket API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "C#",
+      "ASP.NET Core",
+      "SQL Server",
+      "Swagger"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/Sistema-de-Chamados---API-ASP.NET-Core-",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Ticket API in ASP.NET Core, with status, SQL Server, and Swagger.",
+      "pt": "API de chamados em ASP.NET Core, com status, SQL Server e Swagger.",
+      "fr": "API de tickets en ASP.NET Core, avec statuts, SQL Server et Swagger."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "golang-user-api",
+    "title": "Go User API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Go",
+      "REST"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/api-golang-crud",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Go REST API with a layered user CRUD.",
+      "pt": "API REST em Go com CRUD de usuários em camadas.",
+      "fr": "API REST en Go avec un CRUD d'utilisateurs en couches."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "typescript-rest-api",
+    "title": "TypeScript REST API",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "TypeScript",
+      "REST"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/Desenvolvimento-e-manuten-o-de-APIs-REST-escal-veis",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "REST API development in TypeScript. Endpoints and persistence are not described beyond that.",
+      "pt": "Desenvolvimento de API REST em TypeScript. Endpoints e persistência não são descritos além disso.",
+      "fr": "Développement d'API REST en TypeScript. Les endpoints et la persistance ne sont pas décrits au-delà."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "java-design-patterns",
+    "title": "Java Design Patterns",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "Java",
+      "Design patterns"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/dio-desafio-projeto",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Java design-patterns exercise.",
+      "pt": "Exercício de design patterns em Java.",
+      "fr": "Exercice de patrons de conception en Java."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "java-fundamentals",
+    "title": "Java Fundamentals",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "Java"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/dio-java-fundamentos",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Java fundamentals for software development.",
+      "pt": "Fundamentos de Java para desenvolvimento de software.",
+      "fr": "Fondamentaux Java pour le développement logiciel."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "java-developer-notes",
+    "title": "Java Developer Notes",
+    "category": "backend",
+    "tags": [
+      "backend"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "Java"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/JAVA-Developer",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Java development studies and practice material.",
+      "pt": "Estudos e material de prática em desenvolvimento Java.",
+      "fr": "Études et matériel de pratique en développement Java."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "portfolio-landing",
+    "title": "Portfolio Landing Page",
+    "category": "frontend",
+    "tags": [
+      "frontend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/Developer-Portfolio-Landing-Page",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Developer portfolio landing page.",
+      "pt": "Landing page de portfólio de desenvolvedor.",
+      "fr": "Page d'accueil de portfolio de développeur."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "company-site",
+    "title": "Company Website",
+    "category": "frontend",
+    "tags": [
+      "frontend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/meu-site-empresa",
+    "demo": "https://abdoulrl2028-cloud-dev.github.io/meu-site-empresa/",
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Responsive company website built with HTML, CSS, and JavaScript. A GitHub Pages deployment is published.",
+      "pt": "Site empresarial responsivo feito com HTML, CSS e JavaScript. Há uma publicação no GitHub Pages.",
+      "fr": "Site d'entreprise responsive réalisé en HTML, CSS et JavaScript. Un déploiement GitHub Pages est publié."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "mobile-digital-products",
+    "title": "Mobile Digital Products",
+    "category": "frontend",
+    "tags": [
+      "frontend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Next.js",
+      "TypeScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/mobile-digital-products",
+    "demo": "https://mobile-digital-products.vercel.app",
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Landing page for mobile digital products, built with Next.js. A live deployment is published.",
+      "pt": "Landing page de produtos digitais mobile, feita com Next.js. Há uma publicação ao vivo.",
+      "fr": "Page d'atterrissage pour des produits numériques mobiles, réalisée avec Next.js. Un déploiement public est en ligne."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "carteira-digital",
+    "title": "Carteira Digital",
+    "category": "frontend",
+    "tags": [
+      "frontend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "React",
+      "Tailwind CSS"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/carteira-digital",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Web digital wallet built with React and Tailwind CSS. No live demo URL is published.",
+      "pt": "Carteira digital web feita com React e Tailwind CSS. Nenhuma URL de demonstração ao vivo foi publicada.",
+      "fr": "Portefeuille numérique web réalisé avec React et Tailwind CSS. Aucune URL de démo n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "github-profile-site",
+    "title": "GitHub Profile Portfolio",
+    "category": "frontend",
+    "tags": [
+      "frontend"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Portfolio"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/abdoulrl2028-cloud-Dev",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Repository described as a game, mobile, and software portfolio. This website is a separate project.",
+      "pt": "Repositório descrito como um portfólio de jogos, mobile e software. Este website é um projeto separado.",
+      "fr": "Dépôt décrit comme un portfolio jeux, mobile et logiciel. Ce site est un projet distinct."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "forest-cinematic-game",
+    "title": "Forest Cinematic Game",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Unity 6",
+      "C#"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/ForestCinematicGame",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Public Unity 6 project. The repository describes a cinematic 3D game in a forest, with warriors and a playable chapter 1. No trailer, screenshot, or download URL is published.",
+      "pt": "Projeto público em Unity 6. O repositório descreve um jogo 3D cinematográfico na floresta, com guerreiros e um capítulo 1 jogável. Nenhum trailer, captura ou URL de download foi publicado.",
+      "fr": "Projet public sous Unity 6. Le dépôt décrit un jeu 3D cinématographique dans une forêt, avec des guerriers et un chapitre 1 jouable. Aucune bande-annonce, capture ou URL de téléchargement n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": {
+      "en": "The repository description says chapter 1 is playable and names a forest and warriors. Further gameplay systems are not documented.",
+      "pt": "A descrição do repositório diz que o capítulo 1 é jogável e cita floresta e guerreiros. Outros sistemas de gameplay não estão documentados.",
+      "fr": "La description du dépôt indique que le chapitre 1 est jouable et cite une forêt et des guerriers. Les autres systèmes de jeu ne sont pas documentés."
+    },
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "fps-3d-unity",
+    "title": "FPS 3D",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/fps-3d-unity",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "3D FPS game in Unity and C#. The repository names a map, enemies, and a HUD. No trailer, screenshot, or download URL is published.",
+      "pt": "Jogo FPS 3D em Unity e C#. O repositório cita um mapa, inimigos e um HUD. Nenhum trailer, captura ou URL de download foi publicado.",
+      "fr": "Jeu FPS 3D en Unity et C#. Le dépôt cite une carte, des ennemis et un HUD. Aucune bande-annonce, capture ou URL de téléchargement n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": {
+      "en": "Documented in the repository description: a map, enemies, and a HUD.",
+      "pt": "Documentado na descrição do repositório: um mapa, inimigos e um HUD.",
+      "fr": "Documenté dans la description du dépôt : une carte, des ennemis et un HUD."
+    },
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "apartment-game",
+    "title": "Apartment Game",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/ApartmentGame",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "3D apartment exploration game built in Unity and C#. No trailer, screenshot, or download URL is published.",
+      "pt": "Jogo 3D de exploração de um apartamento, feito em Unity e C#. Nenhum trailer, captura ou URL de download foi publicado.",
+      "fr": "Jeu d'exploration 3D d'un appartement, réalisé avec Unity et C#. Aucune bande-annonce, capture ou URL de téléchargement n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": {
+      "en": "The repository describes apartment exploration. Interaction systems beyond that sentence are not documented.",
+      "pt": "O repositório descreve a exploração de um apartamento. Sistemas de interação além dessa frase não estão documentados.",
+      "fr": "Le dépôt décrit l'exploration d'un appartement. Les systèmes d'interaction au-delà de cette phrase ne sont pas documentés."
+    },
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "sahel-world",
+    "title": "Sahel World",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/sahel-world",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Fictional Sahel world built in Unity. The repository names villages, factions, weapons, and streamed regions. No trailer or download URL is published.",
+      "pt": "Mundo fictício do Sahel feito na Unity. O repositório cita vilas, facções, armas e regiões em streaming. Nenhum trailer ou URL de download foi publicado.",
+      "fr": "Monde fictif du Sahel réalisé dans Unity. Le dépôt cite des villages, des factions, des armes et des régions en streaming. Aucune bande-annonce ou URL de téléchargement n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": {
+      "en": "Documented in the repository description: villages, factions, weapons, and streamed regions.",
+      "pt": "Documentado na descrição do repositório: vilas, facções, armas e regiões em streaming.",
+      "fr": "Documenté dans la description du dépôt : villages, factions, armes et régions en streaming."
+    },
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "survivantes-platformer",
+    "title": "Survivantes Platformer",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/survivantes-platformer",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Survival platformer built in Unity and C#. No trailer, screenshot, or download URL is published.",
+      "pt": "Plataforma de sobrevivência feita em Unity e C#. Nenhum trailer, captura ou URL de download foi publicado.",
+      "fr": "Jeu de plateforme de survie réalisé avec Unity et C#. Aucune bande-annonce, capture ou URL de téléchargement n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "city-game",
+    "title": "City Game",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Unity",
+      "C#"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/2dgaming",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "The repository describes a 3D city game and says a playable browser version exists. No browser URL, trailer, or screenshot is published on GitHub.",
+      "pt": "O repositório descreve um jogo 3D da cidade e diz que existe uma versão jogável no navegador. Nenhuma URL, trailer ou captura foi publicada no GitHub.",
+      "fr": "Le dépôt décrit un jeu 3D de ville et indique qu'une version jouable dans le navigateur existe. Aucune URL, bande-annonce ou capture n'est publiée sur GitHub."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "unity-scene",
+    "title": "Unity 3D Scene",
+    "category": "unity",
+    "tags": [
+      "unity"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Unity"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/cena-3d-unity",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "3D scene in Unity. Contents of the scene are not described beyond that.",
+      "pt": "Cena 3D na Unity. O conteúdo da cena não é descrito além disso.",
+      "fr": "Scène 3D dans Unity. Le contenu de la scène n'est pas décrit au-delà."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "sales-force-mobile",
+    "title": "Sales Force Mobile",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Flutter",
+      "Dart",
+      "Clean Architecture"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/sales-force-mobile-flutter",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Field-sales app in Flutter, using Clean Architecture. No store listing is published.",
+      "pt": "Aplicativo de vendas de campo em Flutter, com Clean Architecture. Nenhuma ficha de loja foi publicada.",
+      "fr": "Application de vente terrain en Flutter, avec Clean Architecture. Aucune fiche de store n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "burkina-faso-services",
+    "title": "Burkina Faso Services",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "prototype",
+    "featured": false,
+    "technologies": [
+      "Kotlin",
+      "Android"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/BurkinaFasoServices",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Independent Android prototype. It is not an application of the government of Burkina Faso.",
+      "pt": "Protótipo Android independente. Não é um aplicativo do governo de Burkina Faso.",
+      "fr": "Prototype Android indépendant. Ce n'est pas une application du gouvernement du Burkina Faso."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": {
+      "en": "Independent Android prototype. It is not an application of the government of Burkina Faso.",
+      "pt": "Protótipo Android independente. Não é um aplicativo do governo de Burkina Faso.",
+      "fr": "Prototype Android indépendant. Ce n'est pas une application du gouvernement du Burkina Faso."
+    }
+  },
+  {
+    "slug": "eletricista-pro-ai",
+    "title": "Eletricista Pro AI",
+    "category": "mobile",
+    "tags": [
+      "mobile",
+      "ai"
+    ],
+    "status": "prototype",
+    "featured": false,
+    "technologies": [
+      "Kotlin",
+      "Android"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/EletricistaProAI",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Android electricity app. The repository describes test version 0.1, with an APK for direct installation. This portfolio does not host that APK.",
+      "pt": "Aplicativo Android de eletricidade. O repositório descreve a versão 0.1 de teste, com APK para instalação direta. Este portfólio não hospeda esse APK.",
+      "fr": "Application Android d'électricité. Le dépôt décrit la version de test 0.1, avec un APK pour installation directe. Ce portfolio n'héberge pas cet APK."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "obramanager",
+    "title": "Obra Manager",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Kotlin",
+      "Android",
+      "Jetpack Compose"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/obramanager",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Android app in Kotlin for construction jobs, tasks, photos, and costs. No store listing is published.",
+      "pt": "Aplicativo Android em Kotlin para obras, tarefas, fotos e custos. Nenhuma ficha de loja foi publicada.",
+      "fr": "Application Android en Kotlin pour des chantiers, des tâches, des photos et des coûts. Aucune fiche de store n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "ai-job-assistant",
+    "title": "AI Job Assistant",
+    "category": "mobile",
+    "tags": [
+      "mobile",
+      "ai"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Flutter",
+      "Dart",
+      "Supabase"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/ai-job-assistant",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Flutter app for jobs, private resumes, and applications. The repository topics include Supabase. No store listing is published.",
+      "pt": "Aplicativo Flutter para vagas, currículos privados e candidaturas. Os tópicos do repositório incluem Supabase. Nenhuma ficha de loja foi publicada.",
+      "fr": "Application Flutter pour des offres, des CV privés et des candidatures. Les topics du dépôt incluent Supabase. Aucune fiche de store n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "bank-statement-kotlin",
+    "title": "Bank Statement",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Kotlin"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/extrato-bancario-kotlin",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Bank statement app built with Kotlin. No store listing or live demo is published.",
+      "pt": "Aplicativo de extrato bancário feito com Kotlin. Nenhuma ficha de loja ou demonstração ao vivo foi publicada.",
+      "fr": "Application de relevé bancaire réalisée avec Kotlin. Aucune fiche de store ou démo en ligne n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "enterprise-mobile",
+    "title": "Enterprise Mobile Application",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "React Native",
+      "Expo",
+      "TypeScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/-Enterprise-Mobile-Application",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Business app in React Native and Expo, with auth and state. No store listing is published.",
+      "pt": "Aplicativo de negócios em React Native e Expo, com autenticação e estado. Nenhuma ficha de loja foi publicada.",
+      "fr": "Application métier en React Native et Expo, avec authentification et état. Aucune fiche de store n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "safegrid",
+    "title": "SafeGrid",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "React Native",
+      "TypeScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/safegrid-app",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "React Native app for simulated drones, vehicles, and emergencies. The repository describes the scenario as simulated.",
+      "pt": "Aplicativo React Native para drones, veículos e emergências simulados. O repositório descreve o cenário como simulado.",
+      "fr": "Application React Native pour des drones, des véhicules et des urgences simulés. Le dépôt décrit le scénario comme simulé."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "digital-wallet-mobile",
+    "title": "Digital Wallet Mobile",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "TypeScript"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/digital-wallet-mobile",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Mobile digital wallet app. No store listing or live demo is published.",
+      "pt": "Aplicativo móvel de carteira digital. Nenhuma ficha de loja ou demonstração ao vivo foi publicada.",
+      "fr": "Application mobile de portefeuille numérique. Aucune fiche de store ou démo n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "finance-control",
+    "title": "Finance Control",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "React Native",
+      "Expo",
+      "Firebase Authentication",
+      "SQLite"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/finance-control-app",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "The repository description lists React Native (Expo), Firebase Authentication, SQLite, GitHub, and Figma. No store listing is published.",
+      "pt": "A descrição do repositório lista React Native (Expo), Firebase Authentication, SQLite, GitHub e Figma. Nenhuma ficha de loja foi publicada.",
+      "fr": "La description du dépôt liste React Native (Expo), Firebase Authentication, SQLite, GitHub et Figma. Aucune fiche de store n'est publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "flutter-studies",
+    "title": "Flutter Studies",
+    "category": "mobile",
+    "tags": [
+      "mobile"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "Flutter",
+      "Dart"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/Flutter--projects",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Flutter studies and mobile app projects.",
+      "pt": "Estudos de Flutter e projetos de aplicativos móveis.",
+      "fr": "Études Flutter et projets d'applications mobiles."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "gesture-recognition",
+    "title": "Gesture Recognition",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "status": "public",
+    "featured": true,
+    "technologies": [
+      "Python",
+      "OpenCV",
+      "Computer vision"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/gesture-recognition-ml",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Gesture recognition with Python, OpenCV, and computer vision. The repository topics also include machine learning. Measured accuracy is not published.",
+      "pt": "Reconhecimento de gestos com Python, OpenCV e visão computacional. Os tópicos do repositório também incluem machine learning. A acurácia medida não foi publicada.",
+      "fr": "Reconnaissance de gestes avec Python, OpenCV et vision par ordinateur. Les topics du dépôt incluent aussi le machine learning. La précision mesurée n'est pas publiée."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "rachid-ai-assistant",
+    "title": "Rachid AI Assistant",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "status": "public",
+    "featured": false,
+    "technologies": [
+      "Python"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/rachid-ai-assistant",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Rachid AI Assistant Pro: the repository describes chat, a sales page, and authorized promotion on Facebook. Benchmarks are not published.",
+      "pt": "Rachid AI Assistant Pro: o repositório descreve chat, uma página de vendas e divulgação autorizada no Facebook. Benchmarks não foram publicados.",
+      "fr": "Rachid AI Assistant Pro : le dépôt décrit un chat, une page de vente et une promotion autorisée sur Facebook. Aucun benchmark n'est publié."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "ai-chatbot-api",
+    "title": "AI Chatbot API",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "status": "undocumented",
+    "featured": false,
+    "technologies": [
+      "API"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/ai-chatbot-api",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Public repository. GitHub has no description of the stack, model, or results.",
+      "pt": "Repositório público. O GitHub não tem descrição da stack, do modelo ou dos resultados.",
+      "fr": "Dépôt public. GitHub n'a pas de description de la stack, du modèle ou des résultats."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "wex-bootcamp",
+    "title": "WEX End-to-End Engineering",
+    "category": "devops",
+    "tags": [
+      "devops"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "C#",
+      ".NET",
+      "SQL",
+      "Docker",
+      "Cloud"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/bootcamp-wex-end-to-end-engineering",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "End-to-end engineering bootcamp: C#, .NET, SQL, Docker, and cloud.",
+      "pt": "Bootcamp de engenharia de ponta a ponta: C#, .NET, SQL, Docker e nuvem.",
+      "fr": "Bootcamp d'ingénierie de bout en bout : C#, .NET, SQL, Docker et cloud."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "aws-pharmacy-study",
+    "title": "AWS Pharmacy Cost Study",
+    "category": "devops",
+    "tags": [
+      "devops"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "AWS",
+      "JavaScript",
+      "Cloud"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/aws-farmacia-reducao-custos",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Study of a pharmacy cost-reduction platform on AWS. It is study material, not a claimed production deployment.",
+      "pt": "Estudo de uma plataforma de redução de custos de farmácia na AWS. É material de estudo, não um deploy de produção afirmado.",
+      "fr": "Étude d'une plateforme de réduction des coûts d'une pharmacie sur AWS. C'est un support d'étude, pas un déploiement de production affirmé."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "cybersecurity-roadmap",
+    "title": "Cybersecurity Roadmap",
+    "category": "security",
+    "tags": [
+      "security"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "Cybersecurity"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/cybersecurity-roadmap",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Cybersecurity study roadmap. It is not a certification or an audit report.",
+      "pt": "Roteiro de estudo em cibersegurança. Não é uma certificação nem um relatório de auditoria.",
+      "fr": "Feuille de route d'étude en cybersécurité. Ce n'est ni une certification ni un rapport d'audit."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "phishing-awareness-lab",
+    "title": "Phishing Awareness Lab",
+    "category": "security",
+    "tags": [
+      "security"
+    ],
+    "status": "study",
+    "featured": false,
+    "technologies": [
+      "Cybersecurity",
+      "Studies"
+    ],
+    "github": "https://github.com/abdoulrl2028-cloud-Dev/dio-projeto-phishing",
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Ethical lab, in a controlled environment, for understanding phishing. This portfolio does not publish attack procedures.",
+      "pt": "Laboratório ético, em ambiente controlado, para compreender phishing. Este portfólio não publica procedimentos de ataque.",
+      "fr": "Laboratoire éthique, dans un environnement contrôlé, pour comprendre le phishing. Ce portfolio ne publie pas de procédures d'attaque."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "unreal-cinematic",
+    "title": "Cinematic Game",
+    "category": "unreal",
+    "tags": [
+      "unreal"
+    ],
+    "status": "planned",
+    "featured": false,
+    "technologies": [
+      "Unreal Engine 5"
+    ],
+    "github": null,
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Planned. There is no public Unreal Engine repository for a cinematic game yet.",
+      "pt": "Planejado. Ainda não há um repositório público de Unreal Engine para um jogo cinematográfico.",
+      "fr": "Planifié. Il n'y a pas encore de dépôt public Unreal Engine pour un jeu cinématographique."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "unreal-environments",
+    "title": "Realistic Environments",
+    "category": "unreal",
+    "tags": [
+      "unreal"
+    ],
+    "status": "planned",
+    "featured": false,
+    "technologies": [
+      "Unreal Engine 5"
+    ],
+    "github": null,
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Planned. There is no public Unreal Engine repository for realistic environments yet.",
+      "pt": "Planejado. Ainda não há um repositório público de Unreal Engine para ambientes realistas.",
+      "fr": "Planifié. Il n'y a pas encore de dépôt public Unreal Engine pour des environnements réalistes."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "unreal-ai",
+    "title": "Character AI",
+    "category": "unreal",
+    "tags": [
+      "unreal"
+    ],
+    "status": "planned",
+    "featured": false,
+    "technologies": [
+      "Unreal Engine 5"
+    ],
+    "github": null,
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Planned. There is no public Unreal Engine repository for character AI yet.",
+      "pt": "Planejado. Ainda não há um repositório público de Unreal Engine para IA de personagens.",
+      "fr": "Planifié. Il n'y a pas encore de dépôt public Unreal Engine pour l'IA de personnages."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "unreal-combat",
+    "title": "Combat Systems",
+    "category": "unreal",
+    "tags": [
+      "unreal"
+    ],
+    "status": "planned",
+    "featured": false,
+    "technologies": [
+      "Unreal Engine 5"
+    ],
+    "github": null,
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Planned. There is no public Unreal Engine repository for combat systems yet.",
+      "pt": "Planejado. Ainda não há um repositório público de Unreal Engine para sistemas de combate.",
+      "fr": "Planifié. Il n'y a pas encore de dépôt public Unreal Engine pour des systèmes de combat."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  },
+  {
+    "slug": "unreal-animation",
+    "title": "3D Animation",
+    "category": "unreal",
+    "tags": [
+      "unreal"
+    ],
+    "status": "planned",
+    "featured": false,
+    "technologies": [
+      "Unreal Engine 5"
+    ],
+    "github": null,
+    "demo": null,
+    "trailer": null,
+    "image": null,
+    "summary": {
+      "en": "Planned. There is no public Unreal Engine repository for 3D animation yet.",
+      "pt": "Planejado. Ainda não há um repositório público de Unreal Engine para animação 3D.",
+      "fr": "Planifié. Il n'y a pas encore de dépôt public Unreal Engine pour l'animation 3D."
+    },
+    "architecture": null,
+    "features": null,
+    "challenges": null,
+    "tests": null,
+    "gameplay": null,
+    "systems": null,
+    "platforms": null,
+    "disclaimer": null
+  }
+]

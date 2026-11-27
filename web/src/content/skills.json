@@ -1,0 +1,309 @@
+{
+  "groups": [
+    {
+      "id": "backend",
+      "items": [
+        {
+          "name": "Java",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Spring Boot",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Python",
+          "evidence": "practiced"
+        },
+        {
+          "name": "FastAPI",
+          "evidence": "practiced"
+        },
+        {
+          "name": "C#",
+          "evidence": "practiced"
+        },
+        {
+          "name": "ASP.NET Core",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Node.js",
+          "evidence": "practiced"
+        },
+        {
+          "name": "PostgreSQL",
+          "evidence": "practiced"
+        },
+        {
+          "name": "SQL Server",
+          "evidence": "practiced"
+        },
+        {
+          "name": "JWT",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Go",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Redis",
+          "evidence": "portfolio"
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "items": [
+        {
+          "name": "React",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Next.js",
+          "evidence": "practiced"
+        },
+        {
+          "name": "TypeScript",
+          "evidence": "practiced"
+        },
+        {
+          "name": "JavaScript",
+          "evidence": "practiced"
+        },
+        {
+          "name": "HTML5",
+          "evidence": "practiced"
+        },
+        {
+          "name": "CSS3",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Tailwind CSS",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Responsive design",
+          "evidence": "practiced"
+        }
+      ]
+    },
+    {
+      "id": "fullstack",
+      "items": [
+        {
+          "name": "REST APIs",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Next.js + API",
+          "evidence": "practiced"
+        },
+        {
+          "name": "FastAPI + web",
+          "evidence": "practiced"
+        }
+      ]
+    },
+    {
+      "id": "unity",
+      "items": [
+        {
+          "name": "Unity",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Unity 6",
+          "evidence": "practiced"
+        },
+        {
+          "name": "C#",
+          "evidence": "practiced"
+        },
+        {
+          "name": "URP / HDRP",
+          "evidence": "planned"
+        },
+        {
+          "name": "Cinemachine",
+          "evidence": "planned"
+        },
+        {
+          "name": "Animator Controller",
+          "evidence": "planned"
+        },
+        {
+          "name": "NavMesh",
+          "evidence": "planned"
+        },
+        {
+          "name": "Shader Graph",
+          "evidence": "planned"
+        },
+        {
+          "name": "Blender",
+          "evidence": "planned"
+        }
+      ]
+    },
+    {
+      "id": "unreal",
+      "items": [
+        {
+          "name": "Unreal Engine 5",
+          "evidence": "planned"
+        },
+        {
+          "name": "C++",
+          "evidence": "planned"
+        },
+        {
+          "name": "Blueprints",
+          "evidence": "planned"
+        },
+        {
+          "name": "Niagara",
+          "evidence": "planned"
+        },
+        {
+          "name": "Animation Blueprints",
+          "evidence": "planned"
+        },
+        {
+          "name": "Behavior Trees",
+          "evidence": "planned"
+        },
+        {
+          "name": "Lumen",
+          "evidence": "planned"
+        },
+        {
+          "name": "Nanite",
+          "evidence": "planned"
+        },
+        {
+          "name": "Sequencer",
+          "evidence": "planned"
+        },
+        {
+          "name": "Level Design",
+          "evidence": "planned"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "items": [
+        {
+          "name": "Flutter",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Dart",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Android",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Kotlin",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Jetpack Compose",
+          "evidence": "practiced"
+        },
+        {
+          "name": "React Native",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Expo",
+          "evidence": "practiced"
+        },
+        {
+          "name": "REST integration",
+          "evidence": "practiced"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "items": [
+        {
+          "name": "Python",
+          "evidence": "practiced"
+        },
+        {
+          "name": "OpenCV",
+          "evidence": "practiced"
+        },
+        {
+          "name": "Machine learning",
+          "evidence": "practiced"
+        },
+        {
+          "name": "LLM integration",
+          "evidence": "planned"
+        },
+        {
+          "name": "Recommendation systems",
+          "evidence": "planned"
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "items": [
+        {
+          "name": "Docker",
+          "evidence": "study"
+        },
+        {
+          "name": "Cloud",
+          "evidence": "study"
+        },
+        {
+          "name": "AWS",
+          "evidence": "study"
+        },
+        {
+          "name": "GitHub Actions",
+          "evidence": "portfolio"
+        },
+        {
+          "name": "PostgreSQL",
+          "evidence": "portfolio"
+        },
+        {
+          "name": "Redis",
+          "evidence": "portfolio"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "items": [
+        {
+          "name": "JWT",
+          "evidence": "practiced"
+        },
+        {
+          "name": "API validation",
+          "evidence": "practiced"
+        },
+        {
+          "name": "OWASP-oriented controls",
+          "evidence": "portfolio"
+        },
+        {
+          "name": "Security studies",
+          "evidence": "study"
+        }
+      ]
+    }
+  ]
+}
