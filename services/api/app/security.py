@@ -15,9 +15,9 @@ _buckets: dict[str, list[float]] = defaultdict(list)
 
 
 def same_secret(left: str, right: str) -> bool:
-    if len(left) != len(right):
-        return False
-    return hmac.compare_digest(left, right)
+    left_digest = hashlib.sha256(left.encode()).digest()
+    right_digest = hashlib.sha256(right.encode()).digest()
+    return hmac.compare_digest(left_digest, right_digest)
 
 
 def issue_token(email: str) -> str:
@@ -52,9 +52,11 @@ def require_admin(request: Request) -> str:
 
 
 def client_ip(request: Request) -> str:
-    forwarded = request.headers.get("x-forwarded-for", "")
-    if forwarded:
-        return forwarded.split(",")[0].strip()[:80]
+    settings = get_settings()
+    if settings.trust_proxy:
+        forwarded = request.headers.get("x-forwarded-for", "")
+        if forwarded:
+            return forwarded.split(",")[0].strip()[:80]
     return request.client.host if request.client else "unknown"
 
 

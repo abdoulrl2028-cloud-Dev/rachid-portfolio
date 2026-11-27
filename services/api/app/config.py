@@ -20,6 +20,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     environment: str = "development"
+    trust_proxy: bool = False
     session_secret: str
     admin_email: str
     admin_password: str
